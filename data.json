@@ -1,16 +1,1 @@
-[
- {
-  "id": "y1796795975584456",
-  "lot": "685",
-  "count": "16/1",
-  "type": "100% Bci cotn",
-  "color": "",
-  "sup": "FAISAL",
-  "buyer": "",
-  "loc": "107",
-  "qty": "50",
-  "unit": "bag",
-  "note": "",
-  "t": 1796795975584
- }
-]
+[{"id":"y1796795975584456","lot":"685","count":"16/1","type":"100% Bci cotn","color":"","sup":"FAISAL","buyer":"","loc":"107","qty":"50","unit":"bag","note":"","t":1796795975584},{"lot":"90206/26","count":"30/1","type":"100% Cmi cotn","color":"","sup":"SELCUK","buyer":"","loc":"98","qty":"20","unit":"bag","note":"","t":1796804055881,"id":"y1796804055881707"},{"lot":"DH08680WZ","count":"75D/36F","type":"100% Black poly","color":"BLACK","sup":"ZHENJIANG","buyer":"","loc":"133","qty":"50","unit":"carton","note":"","t":1796804218521,"id":"y1796804218521855"}]
